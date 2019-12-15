@@ -1,4 +1,13 @@
-= Netzwerk-Setup
+= Netzwerk Setup
+:doctype: book
+:appendix-caption: Appx
+:sectnums:
+:toc: left
+:source-highlighter: coderay
+:webfonts!:
+:icons: font
+:iconfont-remote!:
+:iconfont-name: css/fonts/awesome
 
 1. DSL-kaufen
 2. Firmware installieren
