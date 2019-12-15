@@ -1,0 +1,3 @@
+Documentation available // verfügbare Dokumentation
+
+Please use AciiDoc for new pages // Bitte AsciiDoc bei neuen Seiten verwendetn
