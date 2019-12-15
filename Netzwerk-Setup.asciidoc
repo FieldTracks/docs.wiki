@@ -1,1 +1,5 @@
-Hier könnte Ihre Werbung stehen!
+= Netzwerk-Setup
+
+1. DSL-kaufen
+2. Firmware installieren
+3. Profit
